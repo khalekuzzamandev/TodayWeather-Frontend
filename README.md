@@ -1,19 +1,23 @@
+
 # 🌤️ TodayWeather – Global Weather Dashboard
+
 <p align="center">
-  <a href="https://gi-gnex.vercel.app/">
+  <a href="YOUR_LIVE_WEBSITE_URL">
     <img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge" />
   </a>
-  <a href="https://github.com/muradvcv/GiGNEX">
-    <img src="https://img.shields.io/badge/Client-Repository-blue?style=for-the-badge" />
+  <a href="https://github.com/khalekuzzamandev/TodayWeather-Frontend">
+    <img src="https://img.shields.io/badge/Frontend-Repository-blue?style=for-the-badge" />
   </a>
-  <a href="https://github.com/muradvcv/GiGNEX-BACKEND">
-    <img src="https://img.shields.io/badge/Server-Repository-orange?style=for-the-badge" />
-  </a>
-</p>###
----
-<p align="center">
-  <img src="/Today weather.PNG" alt="SkillSwap Dashboard Overview" width="100%" />
 </p>
+
+---
+
+## 📸 Project Screenshot
+
+<p align="center">
+  <img src="./Today%20weather.PNG" alt="TodayWeather Dashboard Preview" width="100%" />
+</p>
+
 
 TodayWeather is a premium, responsive global weather dashboard built with **Next.js, React 19, TypeScript, and Tailwind CSS**. It provides real-time weather information, hourly forecasts, 7-day weather predictions, air quality insights, and interactive map-based location views using live Open-Meteo APIs.
 
