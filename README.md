@@ -276,7 +276,7 @@ npm run dev
 Visit:
 
 ```text
-http://localhost:3000
+https://today-weather-frontend-394k.vercel.app
 ```
 
 ---
