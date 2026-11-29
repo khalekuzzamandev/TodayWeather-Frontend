@@ -3,10 +3,10 @@
   <a href="https://today-weather-frontend-394k.vercel.app">
     <img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge" />
   </a>
-  <a href="https://github.com/muradvcv/GiGNEX">
+  <a href="https://github.com/khalekuzzamandev/TodayWeather-Frontend">
     <img src="https://img.shields.io/badge/Client-Repository-blue?style=for-the-badge" />
   </a>
-  <a href="https://github.com/muradvcv/GiGNEX-BACKEND">
+  <a href="https://github.com/khalekuzzamandev/TodayWeather-Frontend">
     <img src="https://img.shields.io/badge/Server-Repository-orange?style=for-the-badge" />
   </a>
 </p>
