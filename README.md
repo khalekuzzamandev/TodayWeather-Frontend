@@ -16,7 +16,7 @@
 ## 📸 Project Screenshot
 
 <p align="center">
-  <img src="./Today%20weather.PNG" alt="TodayWeather Dashboard Preview" width="100%" />
+  <img src="./TodayWeatherBannerImage.PNG" alt="TodayWeather Dashboard Preview" width="100%" />
 </p>
 
 
