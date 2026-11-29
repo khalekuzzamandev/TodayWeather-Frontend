@@ -1,7 +1,7 @@
 # 🌤️ TodayWeather – Global Weather Dashboard
 
 <p align="center">
-  <img src=".TodayWeatherBannerImage.PNG" alt="TodayWeather Global Weather Dashboard" width="100%" />
+  <img src="./TodayWeatherBannerImage.PNG" alt="TodayWeather Global Weather Dashboard" width="100%" />
 </p>
 
 <p align="center">
