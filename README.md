@@ -1,9 +1,6 @@
-
-# 🌤️ TodayWeather – Global Weather Dashboard
-
 # 🌤️ TodayWeather – Global Weather Dashboard
 <p align="center">
-  <a href="https://gi-gnex.vercel.app/">
+  <a href="https://today-weather-frontend-394k.vercel.app">
     <img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge" />
   </a>
   <a href="https://github.com/muradvcv/GiGNEX">
