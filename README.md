@@ -1,20 +1,22 @@
 # 🌤️ TodayWeather – Global Weather Dashboard
-
 <p align="center">
-  <img src="./TodayWeatherBannerImage.PNG" alt="TodayWeather Global Weather Dashboard" width="100%" />
-</p>
-
-<p align="center">
-  **Your World. Your Weather.**
-</p>
-
-<p align="center">
-  <a href="https://today-weather-frontend-394k.vercel.app/">
-    <img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge" alt="Live Demo" />
+  <a href="https://today-weather-frontend-394k.vercel.app">
+    <img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge" />
   </a>
   <a href="https://github.com/khalekuzzamandev/TodayWeather-Frontend">
-    <img src="https://img.shields.io/badge/GitHub-Repository-blue?style=for-the-badge&logo=github" alt="GitHub Repository" />
+    <img src="https://img.shields.io/badge/Client-Repository-blue?style=for-the-badge" />
   </a>
+  <a href="https://github.com/khalekuzzamandev/TodayWeather-Frontend">
+    <img src="https://img.shields.io/badge/Server-Repository-orange?style=for-the-badge" />
+  </a>
+</p>
+
+---
+
+## 📸 Project Screenshot
+
+<p align="center">
+  <img src="./TodayWeatherBannerImage.PNG" alt="TodayWeather Dashboard Preview" width="100%" />
 </p>
 
 ---
