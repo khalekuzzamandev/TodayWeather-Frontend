@@ -1,12 +1,16 @@
 
 # 🌤️ TodayWeather – Global Weather Dashboard
 
+# 🌤️ TodayWeather – Global Weather Dashboard
 <p align="center">
-  <a href="YOUR_LIVE_WEBSITE_URL">
+  <a href="https://gi-gnex.vercel.app/">
     <img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge" />
   </a>
-  <a href="https://github.com/khalekuzzamandev/TodayWeather-Frontend">
-    <img src="https://img.shields.io/badge/Frontend-Repository-blue?style=for-the-badge" />
+  <a href="https://github.com/muradvcv/GiGNEX">
+    <img src="https://img.shields.io/badge/Client-Repository-blue?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/muradvcv/GiGNEX-BACKEND">
+    <img src="https://img.shields.io/badge/Server-Repository-orange?style=for-the-badge" />
   </a>
 </p>
 
