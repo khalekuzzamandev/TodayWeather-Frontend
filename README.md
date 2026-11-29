@@ -10,6 +10,7 @@
     <img src="https://img.shields.io/badge/Server-Repository-orange?style=for-the-badge" />
   </a>
 </p>
+---
 <p align="center">
   <img src="/Today weather.PNG" alt="SkillSwap Dashboard Overview" width="100%" />
 </p>
