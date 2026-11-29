@@ -1,5 +1,10 @@
 # 🌤️ TodayWeather – Global Weather Dashboard
 
+<p align="center">
+  <img src="/Today weather.PNG" alt="SkillSwap Dashboard Overview" width="100%" />
+</p>
+
+
 TodayWeather is a premium, responsive global weather dashboard built with **Next.js, React 19, TypeScript, and Tailwind CSS**. It provides real-time weather information, hourly forecasts, 7-day weather predictions, air quality insights, and interactive map-based location views using live Open-Meteo APIs.
 
 The application is designed to deliver a smooth and intuitive weather experience with modern UI, beautiful animations, and support for both desktop and mobile devices.
