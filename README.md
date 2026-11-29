@@ -18,337 +18,521 @@
 <p align="center">
   <img src="./TodayWeatherBannerImage.PNG" alt="TodayWeather Dashboard Preview" width="100%" />
 </p>
+📖 About The Project
 
+TodayWeather is a modern, responsive global weather dashboard built with Next.js, React, TypeScript, and Tailwind CSS. It provides real-time weather information, hourly forecasts, 7-day weather predictions, air quality monitoring, and interactive map-based location visualization.
 
-TodayWeather is a premium, responsive global weather dashboard built with **Next.js, React 19, TypeScript, and Tailwind CSS**. It provides real-time weather information, hourly forecasts, 7-day weather predictions, air quality insights, and interactive map-based location views using live Open-Meteo APIs.
+The application integrates Open-Meteo APIs, OpenStreetMap, and browser geolocation to deliver location-based weather information for cities worldwide.
 
-The application is designed to deliver a smooth and intuitive weather experience with modern UI, beautiful animations, and support for both desktop and mobile devices.
+Designed with a premium dark interface, smooth animations, and an intuitive user experience, TodayWeather makes it easy to explore weather conditions across different locations.
 
-## 🌐 Live Demo
+📸 Project Preview
 
-**Live Website:** [TodayWeather](https://today-weather-frontend-394k.vercel.app/)
+<p align="center">
+  <img src="./Today%20weather.PNG" alt="TodayWeather Dashboard Preview" width="100%" />
+</p>
 
-**GitHub Repository:** [TodayWeather-Frontend](https://github.com/khalekuzzamandev/TodayWeather-Frontend)
+✨ Features
 
----
+🌍 1. Global City Search & Custom Location
 
-## ✨ Features
+Search for cities and countries worldwide.
 
-### 🌍 Global Weather Search
-- Search for cities worldwide.
-- Live city suggestions using Open-Meteo Geocoding API.
-- Select a city to view its weather information.
-- Support for location-based weather information.
+Dynamic location suggestions using Open-Meteo Geocoding API.
 
-### 🌡️ Weather Information
-- Real-time current weather conditions.
-- Current temperature and feels-like temperature.
-- Humidity, wind speed, and atmospheric pressure.
-- Sunrise and sunset information.
-- Weather condition descriptions.
+Display city, region, country, and location details.
 
-### 📅 Weather Forecast
-- Hourly weather forecast.
-- 7-day weather outlook.
-- Daily maximum and minimum temperatures.
-- Weather condition indicators.
-- Detailed forecast information.
+Select a custom location to retrieve weather information.
 
-### 🌫️ Air Quality Monitoring
-- Live air quality information using Open-Meteo Air Quality API.
-- Air Quality Index (AQI).
-- Air pollution insights.
-- Air quality status and health-related indicators.
+Automatically retrieve the user's current location using browser Geolocation API.
 
-### 🗺️ Interactive Weather Map
-- Interactive map using Leaflet and React Leaflet.
-- OpenStreetMap tile integration.
-- Selected city location marker.
-- Map-based location visualization.
+Reverse geocoding to identify the current city using OpenStreetMap Nominatim.
 
-### ⭐ Favorite Locations
-- Save favorite cities.
-- Access favorite locations quickly.
-- Remove cities from favorites.
-- Persistent favorites using browser Local Storage.
+Handle location permission errors and unavailable location services.
 
-### 🎨 Modern User Interface
-- Premium and modern dashboard design.
-- Dark and Light theme support.
-- Celsius (°C) and Fahrenheit (°F) temperature conversion.
-- Smooth animations using Framer Motion.
-- Responsive layouts for mobile, tablet, and desktop.
-- Clean weather cards and interactive components.
+Save the selected location for subsequent page visits.
 
-### ⚡ Performance & Reliability
-- Live weather data integration.
-- Loading indicators and error handling.
-- Graceful API failure handling.
-- Responsive and optimized components.
-- Honest unavailable states when external APIs fail.
+🌡️ 2. Current Weather Dashboard
 
----
+Real-time weather conditions.
 
-## 🛠️ Tech Stack
+Current temperature and feels-like temperature.
 
-### Frontend
-- **Next.js** – React framework with App Router.
-- **React 19** – Component-based UI development.
-- **TypeScript** – Type-safe development.
-- **Tailwind CSS** – Utility-first styling.
+Weather condition descriptions and dynamic weather visuals.
 
-### Libraries & Tools
-- **Framer Motion** – Smooth animations and transitions.
-- **Lucide React** – Modern icon library.
-- **Leaflet** – Interactive maps.
-- **React Leaflet** – React integration for Leaflet.
-- **Local Storage** – Persistent favorite city management.
+Humidity and wind speed.
 
-### APIs & Data Sources
-- **Open-Meteo Weather API** – Current weather and forecasts.
-- **Open-Meteo Geocoding API** – Global city search.
-- **Open-Meteo Air Quality API** – Air quality information.
-- **OpenStreetMap** – Interactive map tiles.
+Atmospheric pressure and visibility.
 
----
+Wind direction and cloud coverage.
 
-## 📂 Project Structure
+Precipitation and UV index.
 
-```text
-TodayWeather/
+Sunrise and sunset information.
+
+Local timezone and last updated time.
+
+📊 3. Weather Highlights
+
+Detailed weather information displayed through dedicated dashboard cards.
+
+Feels Like Temperature.
+
+Humidity.
+
+Wind Speed.
+
+Visibility.
+
+UV Index.
+
+Atmospheric Pressure.
+
+Cloud Coverage.
+
+Precipitation.
+
+⏰ 4. Hourly Weather Forecast
+
+Next 24-hour weather forecast.
+
+Hourly temperature updates.
+
+Weather condition indicators.
+
+Rain probability.
+
+Precipitation information.
+
+Wind speed forecast.
+
+📅 5. 7-Day Weather Forecast
+
+Seven-day weather predictions.
+
+Daily maximum and minimum temperatures.
+
+Weather condition descriptions.
+
+Daily precipitation probability.
+
+Maximum wind speed.
+
+Sunrise and sunset information.
+
+Daily UV index forecast.
+
+🌫️ 6. Air Quality Monitoring
+
+Integrated with the Open-Meteo Air Quality API.
+
+US Air Quality Index (US AQI).
+
+European Air Quality Index.
+
+PM2.5 concentration.
+
+PM10 concentration.
+
+Carbon Monoxide (CO).
+
+Nitrogen Dioxide (NO₂).
+
+Sulphur Dioxide (SO₂).
+
+Ozone (O₃).
+
+AQI health status classification.
+
+🗺️ 7. Interactive Weather Map
+
+Interactive maps using Leaflet and React Leaflet.
+
+OpenStreetMap tile integration.
+
+Selected location visualization.
+
+Dynamic map positioning using latitude and longitude.
+
+Location markers with city information.
+
+Map zoom and navigation controls.
+
+⭐ 8. Favorite Locations
+
+Save frequently visited cities.
+
+Add and remove favorite locations.
+
+Quick access to saved cities.
+
+Persistent favorite locations using browser LocalStorage.
+
+Manage saved locations across page visits.
+
+🌎 9. City Comparison
+
+Compare weather snapshots across different global cities.
+
+New York.
+
+Paris.
+
+Tokyo.
+
+London.
+
+Temperature comparison.
+
+Weather condition overview.
+
+🎨 10. Modern User Interface
+
+Premium dark and light themes.
+
+Celsius (°C) and Fahrenheit (°F) conversion.
+
+Dynamic weather-themed backgrounds.
+
+Smooth animations and transitions using Framer Motion.
+
+Modern icons using Lucide React.
+
+Responsive layouts for mobile, tablet, laptop, and desktop.
+
+Clean dashboard cards and interactive components.
+
+⚡ 11. Performance & Error Handling
+
+Asynchronous API integration.
+
+Loading indicators and error states.
+
+API request cancellation using AbortController.
+
+Location permission error handling.
+
+Graceful handling of unavailable weather and air quality data.
+
+Persistent user preferences using LocalStorage.
+
+🛠️ Technology Stack
+
+Frontend
+
+Next.js 16 – React framework with App Router.
+
+React 19 – Component-based UI development.
+
+TypeScript – Type-safe development.
+
+Tailwind CSS 4 – Utility-first styling.
+
+Libraries & Packages
+
+Framer Motion – Animations and transitions.
+
+Lucide React – Modern icon library.
+
+React Icons – Additional icon support.
+
+Leaflet – Interactive maps.
+
+React Leaflet – React integration for Leaflet.
+
+Recharts – Data visualization library.
+
+HeroUI – UI components.
+
+Zod – Schema validation.
+
+clsx – Conditional class management.
+
+APIs & Data Sources
+
+Open-Meteo Weather API – Current weather and forecasts.
+
+Open-Meteo Geocoding API – Global city search.
+
+Open-Meteo Air Quality API – Air quality information.
+
+Browser Geolocation API – Current device location.
+
+OpenStreetMap – Map tiles and geographic data.
+
+Nominatim API – Reverse geocoding.
+
+📂 Project Structure
+
+TodayWeather-Frontend/
 │
-├── public/
-│   └── assets/
+├── .vscode/
 │
-├── src/
-│   ├── app/
-│   │   ├── layout.tsx
-│   │   ├── page.tsx
-│   │   └── globals.css
-│   │
-│   ├── components/
-│   │   ├── dashboard/
-│   │   ├── weather/
-│   │   ├── forecast/
-│   │   ├── air-quality/
-│   │   ├── map/
-│   │   └── ui/
-│   │
-│   └── lib/
-│       ├── api/
-│       ├── utils/
-│       └── types/
+├── assets/
 │
 ├── docs/
-│   ├── API_DOCUMENTATION.md
-│   ├── PROJECT_STRUCTURE.md
-│   └── SETUP_GUIDE.md
+│
+├── public/
+│
+├── images/
+│
+├── src/
+│   │
+│   ├── app/
+│   │   ├── about/
+│   │   ├── air-quality/
+│   │   ├── compare/
+│   │   ├── contact/
+│   │   ├── favorites/
+│   │   ├── forecast/
+│   │   ├── map/
+│   │   ├── privacy/
+│   │   ├── terms/
+│   │   │
+│   │   ├── error.tsx
+│   │   ├── globals.css
+│   │   ├── icon.png
+│   │   ├── layout.tsx
+│   │   ├── loading.tsx
+│   │   ├── not-found.tsx
+│   │   └── page.tsx
+│   │
+│   ├── components/
+│   │   ├── weather-dashboard.tsx
+│   │   └── weather-map.tsx
+│   │
+│   └── lib/
+│       └── weather.ts
 │
 ├── .gitignore
-├── package.json
-├── tsconfig.json
+├── AGENTS.md
+├── README.md
+├── Today weather.PNG
+├── TodayWeatherBannerImage.PNG
+├── eslint.config.mjs
 ├── next.config.ts
-├── postcss.config.mjs
-└── README.md
-```
+├── package-lock.json
+├── package.json
+└── tsconfig.json
 
-*Note: The structure above represents the documented project organization.*
-
----
-
-## 🚀 Getting Started
+🚀 Getting Started
 
 Follow these instructions to run TodayWeather locally.
 
-### Prerequisites
+Prerequisites
 
 Make sure you have installed:
 
-- Node.js (v18 or later recommended)
-- npm
-- Git
+Node.js (v20 or later recommended)
 
-### 1. Clone the Repository
+npm
 
-```bash
+Git
+
+1. Clone the Repository
+
 git clone https://github.com/khalekuzzamandev/TodayWeather-Frontend.git
-```
 
-### 2. Navigate to the Project Directory
+2. Navigate to the Project Directory
 
-```bash
 cd TodayWeather-Frontend
-```
 
-### 3. Install Dependencies
+3. Install Dependencies
 
-```bash
 npm install
-```
 
-### 4. Start the Development Server
+4. Start the Development Server
 
-```bash
 npm run dev
-```
 
-### 5. Open in Browser
+5. Open in Browser
 
 Visit:
 
-```text
 http://localhost:3000
-```
 
----
+🔑 Environment Variables
 
-## 🔑 Environment Variables
+TodayWeather uses public API endpoints that do not require an API key for its basic functionality.
 
-TodayWeather uses public Open-Meteo API endpoints for its basic weather functionality.
+No additional environment variables are required for the current API integration.
 
-No API key is required for basic usage.
+API Services
 
-The following services are used:
+Service
 
-| Service | API Endpoint |
-|---|---|
-| Geocoding API | https://geocoding-api.open-meteo.com |
-| Weather Forecast API | https://api.open-meteo.com |
-| Air Quality API | https://air-quality-api.open-meteo.com |
-| OpenStreetMap | https://www.openstreetmap.org |
+API Endpoint
 
----
+Geocoding
 
-## 📡 API Integration
+geocoding-api.open-meteo.com
 
-### 1. Geocoding API
+Weather Forecast
+
+api.open-meteo.com
+
+Air Quality
+
+air-quality-api.open-meteo.com
+
+Reverse Geocoding
+
+nominatim.openstreetmap.org
+
+Map Tiles
+
+tile.openstreetmap.org
+
+📡 API Integration
+
+1. Open-Meteo Geocoding API
 
 Used for searching cities worldwide and retrieving geographic coordinates.
 
-```text
 https://geocoding-api.open-meteo.com/v1/search
-```
 
-### 2. Weather Forecast API
+2. Open-Meteo Weather API
 
-Used for retrieving current weather, hourly forecasts, and daily forecasts.
+Used for retrieving current weather, hourly forecasts, and 7-day forecasts.
 
-```text
 https://api.open-meteo.com/v1/forecast
-```
 
-### 3. Air Quality API
+3. Open-Meteo Air Quality API
 
-Used for retrieving air quality information and pollution indicators.
+Used for retrieving AQI and air pollution indicators.
 
-```text
 https://air-quality-api.open-meteo.com/v1/air-quality
-```
 
----
+4. OpenStreetMap Nominatim
 
-## 🧪 Production Checks
+Used for reverse geocoding to identify a city or nearby location from geographic coordinates.
 
-Run the following commands before deployment:
+https://nominatim.openstreetmap.org/reverse
 
-### Lint
+💾 Local Storage
 
-```bash
-npm run lint
-```
+TodayWeather uses browser LocalStorage to persist selected user preferences and locations.
 
-### Production Build
+Storage Key
 
-```bash
+Purpose
+
+todayweather-theme
+
+Saves selected theme
+
+todayweather-favorites
+
+Stores favorite locations
+
+todayweather-selected-location
+
+Stores the selected location
+
+🧪 Available Scripts
+
+Command
+
+Description
+
+npm run dev
+
+Start development server
+
 npm run build
-```
 
-### Start Production Server
+Create production build
 
-```bash
 npm run start
-```
 
----
+Start production server
 
-## 🌍 Deployment
+npm run lint
 
-The application is deployed using **Vercel**.
+Run ESLint checks
 
-**Live Demo:** https://today-weather-frontend-394k.vercel.app/
+🌐 Deployment
+
+The application is deployed using Vercel.
+
+Live Demo: https://today-weather-frontend-394k.vercel.app/
 
 To deploy your own version:
 
-1. Push the project to GitHub.
-2. Import the repository into Vercel.
-3. Configure the project settings.
-4. Deploy the application.
+Push the project to GitHub.
 
----
+Import the repository into Vercel.
 
-## 📱 Responsive Design
+Configure the framework settings.
 
-TodayWeather is designed to work smoothly across different screen sizes:
+Deploy the application.
 
-- Mobile devices
-- Tablets
-- Laptops
-- Desktop screens
+📱 Responsive Design
+
+TodayWeather is designed to provide a consistent experience across different screen sizes.
+
+Mobile devices.
+
+Tablets.
+
+Laptops.
+
+Desktop screens.
 
 The interface adapts to different screen widths while maintaining usability and visual consistency.
 
----
+⚠️ Location Permissions
 
-## 🔒 Error Handling
+The application uses browser Geolocation API to retrieve the device's current coordinates.
 
-The application includes graceful handling for:
+For accurate location-based weather information:
 
-- API request failures.
-- City search errors.
-- Weather data loading states.
-- Air quality data unavailability.
-- Geolocation permission errors.
-- External service interruptions.
+Allow location access in your browser.
 
-The application displays appropriate loading, error, or unavailable states instead of showing fabricated weather information.
+Enable device location services.
 
----
+Select Use My Location.
 
-## 📚 Documentation
+Alternatively, search for any city or country manually.
 
-Additional project documentation:
+If location access is unavailable, users can still search for locations manually.
 
-- [API Documentation](docs/API_DOCUMENTATION.md)
-- [Project Structure](docs/PROJECT_STRUCTURE.md)
-- [Setup Guide](docs/SETUP_GUIDE.md)
-
----
-
-## 🙌 Acknowledgements
+🙌 Acknowledgements
 
 Special thanks to the following services and technologies:
 
-- [Open-Meteo](https://open-meteo.com/) – Free weather and environmental data APIs.
-- [OpenStreetMap](https://www.openstreetmap.org/) – Open-source mapping data.
-- [Next.js](https://nextjs.org/) – React framework.
-- [Tailwind CSS](https://tailwindcss.com/) – CSS framework.
-- [Lucide](https://lucide.dev/) – Icon library.
-- [Framer Motion](https://motion.dev/) – Animation library.
+Open-Meteo – Weather, geocoding, and air quality APIs.
 
----
+OpenStreetMap – Open-source mapping data.
 
-## 👨‍💻 Developer
+Nominatim – Reverse geocoding.
 
-**Md. Khalekuzzaman**
+Next.js – React framework.
 
-Frontend Developer | React & Next.js Developer
+React – UI library.
 
-- **GitHub:** [@khalekuzzamandev](https://github.com/khalekuzzamandev)
-- **LinkedIn:** [khalekuzzamandev](https://www.linkedin.com/in/khalekuzzamandev/)
-- **Portfolio:** [khalekuzzaman.vercel.app](https://khalekuzzaman.vercel.app/)
+Tailwind CSS – CSS framework.
 
----
+Framer Motion – Animation library.
 
-⭐ If you find this project useful, consider giving it a star on GitHub!
+Lucide – Icon library.
 
-**Built with ❤️ by Md. Khalekuzzaman**
+👨‍💻 Developer
+
+Md. Khalekuzzaman
+
+Frontend Developer | Full Stack Developer
+
+GitHub: https://github.com/khalekuzzamandev
+
+LinkedIn: https://www.linkedin.com/in/khalekuzzamandev/
+
+Portfolio: https://khalekuzzaman.vercel.app/
+
+<p align="center">
+  ⭐ If you find this project useful, consider giving it a star on GitHub!
+</p>
+
+<p align="center">
+  Built with ❤️ by Md. Khalekuzzaman
+</p>
